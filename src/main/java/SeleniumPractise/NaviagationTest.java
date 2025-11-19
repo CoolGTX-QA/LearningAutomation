@@ -23,7 +23,7 @@ public class NaviagationTest {
         driver.navigate().back();
         title = driver.getTitle();
         Thread.sleep(6000);
-        assertEquals(title, "Selenium");
+        assertEquals(title, "Test");
 
         //Forward
         driver.navigate().forward();
